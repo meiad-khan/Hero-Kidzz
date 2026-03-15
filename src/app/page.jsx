@@ -1,11 +1,16 @@
 import Image from "next/image";
+import Banner from "./components/home/Banner";
+import Products from "./components/home/Products";
 //
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center">
-      <main>
-        <button className="btn btn-primary">test</button>
-      </main>
+    <div className="space-y-20">
+      <section>
+        <Banner></Banner>
+      </section>
+      <section>
+        <Products />
+      </section>
     </div>
   );
 }
